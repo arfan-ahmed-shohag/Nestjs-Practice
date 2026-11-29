@@ -30,4 +30,4 @@ async function bootstrap() {
 
   await app.listen(Number(app.get(ConfigService).get<string>('PORT')) ?? 3000, '0.0.0.0');
 }
-await bootstrap();
+void bootstrap();

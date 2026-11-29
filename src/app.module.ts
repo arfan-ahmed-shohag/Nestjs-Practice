@@ -2,6 +2,7 @@ import { Module } from '@nestjs/common';
 import { createObserveModule } from '@nestjs/observe';
 import { ProductsModule } from './products/products.module.js';
 import { ConfigModule } from '@nestjs/config';
+import { HealthcheckModule } from './healthcheck/healthcheck.module.js';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -26,7 +27,8 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
         return config;
       }
-    })
+    }),
+    HealthcheckModule
   ],
 })
 export class AppModule { }
